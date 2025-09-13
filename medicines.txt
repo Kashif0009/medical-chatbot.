@@ -1,0 +1,105 @@
+paracetamol|Used to reduce fever and pain|Nausea, stomach upset, allergic reaction (rare)
+ibuprofen|NSAID, reduces inflammation, pain, and fever|Stomach pain, heartburn, nausea
+amoxicillin|Antibiotic for bacterial infections|Diarrhea, rash, nausea
+cetirizine|Used for allergy relief|Drowsiness, dry mouth
+metformin|Used for type 2 diabetes|Nausea, diarrhea, stomach upset
+atorvastatin|Lowers cholesterol|Muscle pain, liver issues (rare)
+azithromycin|Antibiotic for respiratory and skin infections|Diarrhea, nausea, abdominal pain
+diclofenac|Pain relief for arthritis and inflammation|Stomach upset, nausea, dizziness
+omeprazole|Reduces stomach acid, treats ulcers|Headache, diarrhea, stomach pain
+ranitidine|Reduces acid reflux and ulcers|Headache, constipation, diarrhea
+pantoprazole|Treats GERD and acid reflux|Diarrhea, nausea, headache
+losartan|Used for high blood pressure|Dizziness, back pain, cough
+amlodipine|Treats hypertension and angina|Swelling, dizziness, fatigue
+lisinopril|ACE inhibitor for hypertension|Cough, dizziness, headache
+hydrochlorothiazide|Diuretic for hypertension|Dehydration, low potassium, weakness
+furosemide|Diuretic for edema and hypertension|Dehydration, dizziness, muscle cramps
+spironolactone|Diuretic for heart failure|High potassium, nausea, dizziness
+warfarin|Blood thinner|Bleeding, bruising, nausea
+clopidogrel|Prevents blood clots|Bleeding, rash, stomach pain
+aspirin|Pain relief, blood thinner|Stomach upset, bleeding, ulcers
+naproxen|NSAID for pain and inflammation|Heartburn, nausea, dizziness
+levothyroxine|Treats hypothyroidism|Palpitations, weight loss, anxiety
+insulin|Controls blood sugar in diabetes|Hypoglycemia, weight gain
+glimepiride|Oral diabetes medicine|Low blood sugar, dizziness, nausea
+gliclazide|Oral antidiabetic drug|Low blood sugar, headache, nausea
+sitagliptin|Controls blood sugar in type 2 diabetes|Headache, sore throat, hypoglycemia
+linagliptin|Antidiabetic drug|Cough, diarrhea, hypoglycemia
+dapagliflozin|Used for diabetes and heart failure|Urinary tract infections, dehydration
+empagliflozin|Antidiabetic drug|Frequent urination, dehydration
+pioglitazone|Antidiabetic drug|Weight gain, swelling, dizziness
+rosuvastatin|Lowers cholesterol|Muscle pain, headache
+simvastatin|Lowers cholesterol|Muscle weakness, nausea
+pravastatin|Lowers cholesterol|Muscle cramps, rash
+ezetimibe|Cholesterol absorption inhibitor|Diarrhea, joint pain
+hydrocortisone|Steroid for inflammation|Weight gain, mood changes
+prednisone|Steroid for inflammation and allergies|Weight gain, insomnia, mood changes
+dexamethasone|Steroid for inflammation|Mood changes, weight gain, high blood sugar
+betamethasone|Steroid for skin and allergies|Skin irritation, itching
+salbutamol|Asthma reliever inhaler|Tremor, palpitations, headache
+formoterol|Asthma and COPD inhaler|Tremor, dry mouth
+budesonide|Steroid inhaler for asthma|Hoarseness, throat irritation
+fluticasone|Steroid inhaler for asthma|Hoarseness, oral thrush
+montelukast|Prevents asthma attacks|Headache, stomach pain
+theophylline|Bronchodilator|Nausea, insomnia, headache
+acetylcysteine|Mucolytic, clears mucus|Nausea, rash
+codeine|Pain relief, cough suppressant|Constipation, drowsiness
+morphine|Strong pain relief|Constipation, drowsiness, nausea
+tramadol|Moderate pain relief|Dizziness, nausea, constipation
+fentanyl|Strong opioid painkiller|Drowsiness, constipation, nausea
+ketorolac|Pain relief|Nausea, stomach pain, dizziness
+chloroquine|Antimalarial drug|Nausea, vision changes
+hydroxychloroquine|Treats malaria and autoimmune diseases|Nausea, rash, headache
+artemether|Antimalarial drug|Fever, headache, dizziness
+lumefantrine|Antimalarial combination|Weakness, nausea
+quinine|Antimalarial drug|Ringing in ears, nausea, headache
+acyclovir|Antiviral for herpes|Nausea, headache
+valacyclovir|Antiviral for herpes|Headache, nausea, rash
+oseltamivir|Antiviral for flu|Nausea, vomiting
+remdesivir|Antiviral for COVID-19|Nausea, liver issues
+zidovudine|HIV treatment|Anemia, nausea
+lamivudine|HIV treatment|Nausea, diarrhea
+efavirenz|HIV treatment|Dizziness, insomnia
+ritonavir|HIV treatment booster|Diarrhea, nausea
+lopinavir|HIV treatment|Diarrhea, stomach pain
+tenofovir|HIV and hepatitis B treatment|Nausea, kidney issues
+sofosbuvir|Hepatitis C treatment|Fatigue, headache
+ribavirin|Hepatitis C treatment|Anemia, cough
+isoniazid|Tuberculosis treatment|Liver damage, nausea
+rifampicin|Tuberculosis treatment|Orange urine, liver issues
+pyrazinamide|Tuberculosis treatment|Joint pain, liver issues
+ethambutol|Tuberculosis treatment|Vision problems
+levofloxacin|Antibiotic|Nausea, diarrhea
+ciprofloxacin|Antibiotic|Nausea, tendon pain
+moxifloxacin|Antibiotic|Diarrhea, nausea, dizziness
+doxycycline|Antibiotic|Stomach upset, photosensitivity
+tetracycline|Antibiotic|Nausea, vomiting
+chloramphenicol|Antibiotic|Bone marrow suppression
+erythromycin|Antibiotic|Nausea, diarrhea
+clarithromycin|Antibiotic|Nausea, metallic taste
+gentamicin|Antibiotic|Kidney issues, hearing loss
+amikacin|Antibiotic|Kidney damage, dizziness
+vancomycin|Antibiotic|Red man syndrome, kidney damage
+linezolid|Antibiotic|Headache, diarrhea
+meropenem|Antibiotic|Nausea, headache
+imipenem|Antibiotic|Seizures (rare), nausea
+penicillin|Antibiotic|Allergic reaction, rash
+cephalexin|Antibiotic|Diarrhea, rash
+ceftriaxone|Antibiotic|Injection site pain, diarrhea
+cefixime|Antibiotic|Stomach upset, diarrhea
+cefpodoxime|Antibiotic|Nausea, diarrhea
+clindamycin|Antibiotic|Diarrhea, stomach upset
+nitrofurantoin|UTI treatment|Nausea, urine discoloration
+fosfomycin|UTI treatment|Headache, diarrhea
+fluconazole|Antifungal|Headache, nausea
+ketoconazole|Antifungal|Liver issues, nausea
+itraconazole|Antifungal|Nausea, dizziness
+voriconazole|Antifungal|Vision changes, rash
+amphotericin B|Antifungal|Fever, kidney damage
+terbinafine|Antifungal|Nausea, rash
+albendazole|Anti-parasitic|Stomach pain, headache
+mebendazole|Anti-parasitic|Stomach pain, rash
+ivermectin|Anti-parasitic|Dizziness, nausea
+praziquantel|Anti-parasitic|Abdominal pain, dizziness
+levamisole|Anti-parasitic|Nausea, dizziness
+
